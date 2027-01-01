@@ -1,0 +1,45 @@
+{
+  "name": "keyediii — Story, Collage & Reel Studio",
+  "short_name": "keyediii",
+  "description": "Free 9:16 story collages, 1-click browser AI cutouts, stickers, 3D video reels, and IG feed planner.",
+  "start_url": "?page=home&source=pwa",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f5ef",
+  "theme_color": "#253a31",
+  "categories": ["photo", "graphics", "design"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Collage Studio",
+      "short_name": "Collage",
+      "url": "?page=studio",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Reel Templates",
+      "short_name": "Reels",
+      "url": "?page=home#templates",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "IG Feed Planner",
+      "short_name": "Planner",
+      "url": "?page=planner",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

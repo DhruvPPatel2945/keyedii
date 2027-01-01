@@ -1,0 +1,1 @@
+var o=(n,e,r)=>Math.min(r,Math.max(e,n)),b=(n,e,r)=>n+(e-n)*r;function s(n){let e=n>>>0;return()=>(e=Math.imul(e,1664525)+1013904223>>>0,e/4294967296)}var m=n=>e=>e**n,u=n=>e=>1-(1-e)**n,t=n=>e=>e<.5?(2*e)**n/2:1-(2-2*e)**n/2,a=m(2),c=u(2),p=t(2),x=u(3),O=t(3),i=u(4),d=t(4);export{o as a,b,s as c,c as d};
